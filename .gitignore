@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+.env
+.idea/
+.vscode/
+Night_Watch_Night_*.json
+__pycache__/
+*.py[cod]
+.pytest_cache/

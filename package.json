@@ -1,0 +1,23 @@
+{
+  "name": "night-watch",
+  "version": "1.0.0",
+  "description": "Night Watch — Byte City Bank fraud decision service (Node.js + Cloudflare Workers)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "probe:facts": "node tests/probe_all_facts.js",
+    "probe:phrases": "node tests/probe_phrases.js",
+    "replay": "node tests/replay.js",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy",
+    "cf:dry-run": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
